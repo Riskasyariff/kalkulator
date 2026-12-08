@@ -13,3 +13,4 @@ python3 kalkulator.py
 
 - Kontribusi kolaborasi oleh Siti
 - Catatan update utama Latihan Mandiri 2
+- Catatan update kolaborator Latihan Mandiri 2
