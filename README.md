@@ -12,3 +12,4 @@ python3 kalkulator.py
 - Penjumlahan, pengurangan, perkalian, dan pembagian
 
 - Kontribusi kolaborasi oleh Siti
+- Catatan update utama Latihan Mandiri 2
