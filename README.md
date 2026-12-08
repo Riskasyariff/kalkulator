@@ -14,3 +14,10 @@ python3 kalkulator.py
 - Kontribusi kolaborasi oleh Siti
 - Catatan update utama Latihan Mandiri 2
 - Catatan update kolaborator Latihan Mandiri 2
+
+## Daftar Fitur Lengkap
+- Penjumlahan, pengurangan, perkalian, dan pembagian (pembulatan 2 desimal)
+- Nilai maksimum dua bilangan (`maksimum`)
+- Perpangkatan (`pangkat`)
+- Sisa bagi dengan validasi pembagi nol (`modulus`)
+- Akar kuadrat dengan validasi bilangan negatif (`akar`)
