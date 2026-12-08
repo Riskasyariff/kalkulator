@@ -6,3 +6,7 @@ Dibuat oleh: Riska Amalia Putri
 ## Cara Menjalankan
 
 python3 kalkulator.py
+
+## Fitur
+
+- Penjumlahan dan pengurangan
